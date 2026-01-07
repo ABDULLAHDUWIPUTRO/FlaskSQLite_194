@@ -19,7 +19,7 @@
             <p>{{ b.penulis }}</p>
             <div class="card-actions">
                 <a href="{{ url_for('edit', id=b.id) }}"><button class="btn">Edit</button></a>
-                <a href="{{ url_for('url_for', id=b.id) }}"><button class="btn danger">Hapus</button></a>
+                <a href="{{ url_for('delete', id=b.id) }}"><button class="btn danger">Hapus</button></a>
             </div>
         </div>
         {% else %}
